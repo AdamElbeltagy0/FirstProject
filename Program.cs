@@ -33,9 +33,9 @@
 
             //*****************   CALCULATION   ******************//
 
-            Console.WriteLine($"   Cost = {Cost}");
-            Console.WriteLine($"   Taxes = {taxes}");
-            Console.WriteLine($"   Total = {Total}");
+            Console.WriteLine($"   Cost = {Cost:C2}");
+            Console.WriteLine($"   Taxes = {taxes:C2}");
+            Console.WriteLine($"   Total = {Total:C2}");
             #endregion
 
         }
